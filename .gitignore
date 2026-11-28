@@ -1,0 +1,30 @@
+# Environnement virtuel
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données (à télécharger depuis Kaggle, voir le README)
+data/
+
+# MLflow (si tu l'ajoutes plus tard)
+mlruns/
+mlartifacts/
+
+# Secrets et variables d'environnement
+.env
+*.token
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
